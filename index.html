@@ -249,6 +249,20 @@ h2.split-in .ch{transform:none}
 .coach p{color:#c5ced7;margin:0 0 20px;flex:1}.coach blockquote{margin:0;border-left:3px solid var(--y);padding:4px 0 4px 14px;color:#e8edf2;font-style:italic}.coach cite{display:block;font-style:normal;color:#8a96a3;font-size:13px;margin-top:8px}
 @media(max-width:860px){.coaches{grid-template-columns:1fr}}
 .rc.mine{width:auto;margin-top:8px}[hidden]{display:none!important}
+/* logo entrance */
+.logo .w{display:inline-flex;overflow:hidden;padding:2px 0}.logo .w+.w{margin-left:.18em}
+.logo .lt{display:inline-block}.logo .w:not(.w2),.logo .w:not(.w2) .lt{color:inherit}
+.js .logo.prep .lt{transform:translateY(115%) rotate(8deg);opacity:0}
+.js .logo.prep .mark rect{transform:scaleX(0)}
+.logo .mark rect{transform-box:fill-box;transform-origin:left center}
+.logo.go .lt{animation:ltUp .75s cubic-bezier(.2,.9,.25,1.2) both;animation-delay:calc(.35s + var(--i)*45ms)}
+.logo.go .mark rect{animation:barIn .6s cubic-bezier(.7,0,.2,1.3) both}.logo.go .mark rect:nth-child(2){animation-delay:.1s}.logo.go .mark rect:nth-child(3){animation-delay:.2s}
+@keyframes ltUp{from{transform:translateY(115%) rotate(8deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes barIn{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.logo .lt.y{color:var(--y);background:linear-gradient(100deg,var(--y) 35%,#fffbe6 50%,var(--y) 65%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.logo.go .lt.y{animation:ltUp .75s cubic-bezier(.2,.9,.25,1.2) both,shine 5s ease-in-out infinite;animation-delay:calc(.35s + var(--i)*45ms),calc(1.8s + var(--i)*70ms)}
+@keyframes shine{0%{background-position:100% 0}20%,100%{background-position:0 0}}
+.logo:hover .mark rect{animation:barIn .5s cubic-bezier(.7,0,.2,1.3) both}.logo:hover .mark rect:nth-child(2){animation-delay:.07s}.logo:hover .mark rect:nth-child(3){animation-delay:.14s}
 </style>
 <meta property="og:title" content="Force Fitness Gym — Gadhinglaj">
 <meta property="og:description" content="5.0 rated gym on Bhadgaon Road, Gadhinglaj. Open till 12 AM. Book a free trial.">
@@ -543,5 +557,12 @@ f.onsubmit=async e=>{e.preventDefault();const n=f.rn.value.trim(),t=f.rt.value.t
  catch(x){er.textContent='Could not save right now. Please try again.'}
  btn.disabled=false;show()};
 show()})();</script>
+<script>(function(){const a=document.querySelector('nav .logo')||document.querySelector('.logo');if(!a)return;const sp=a.querySelector('span');
+const mk=(t,cls)=>{const w=document.createElement('span');w.className='w '+(cls||'');[...t].forEach((c,i)=>{const l=document.createElement('span');l.className='lt';l.textContent=c;w.append(l)});return w};
+const first=a.childNodes[1];const w1=mk('FORCE'),w2=mk('FITNESS','w2');
+[...w1.children,...w2.children].forEach((l,i)=>{l.style.setProperty('--i',i);if(w2.contains(l))l.classList.add('y')});
+first.replaceWith(w1);sp.replaceWith(w2);a.classList.add('prep');
+const go=()=>{if(a.classList.contains('go'))return;a.classList.add('go');setTimeout(()=>a.classList.remove('prep'),1600)};
+const ld=document.getElementById('loader');if(ld){new MutationObserver((m,o)=>{if(ld.classList.contains('done')){o.disconnect();setTimeout(go,650)}}).observe(ld,{attributes:true});setTimeout(go,4200)}else go()})();</script>
 </body>
 </html>
