@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.className="js"</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Force Fitness Gym — Gadhinglaj</title>
+<meta name="description" content="Force Fitness Gym, Kalekar Complex, Bhadgaon Road, Gadhinglaj. Rated 5.0 on Google. Open until 12 AM. Call 077209 89846.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101418;--slate:#1b232b;--line:#2c3742;--y:#f5c518;--txt:#e9edf1;--mute:#b3bec9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:99;background:var(--y);color:#111;padding:10px 16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1}
+nav{position:fixed;inset:0 0 auto;z-index:10;background:rgba(16,20,24,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Anton;font-size:24px;letter-spacing:1px}.logo span{color:var(--y)}
+.links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--mute)}
+.links a{padding:10px 0;transition:color .2s}.links a:hover{color:var(--y)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#111;font-weight:700;padding:14px 26px;border-radius:4px;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s;min-height:48px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(245,197,24,.25)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--y);box-shadow:none}
+.nav-cta{padding:10px 18px;font-size:14px}
+header{min-height:100vh;display:flex;align-items:flex-end;padding:140px 0 80px;background:linear-gradient(90deg,rgba(16,20,24,.95) 0%,rgba(16,20,24,.7) 50%,rgba(16,20,24,.3) 100%),linear-gradient(0deg,var(--ink),transparent 40%),url(img/g0.jpg) center/cover}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;color:var(--y);font-weight:600;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:22px}
+.eyebrow:before{content:"";width:32px;height:2px;background:var(--y)}
+header h1{font-size:clamp(56px,10vw,128px);max-width:900px}
+header h1 em{font-style:normal;color:var(--y)}
+header p{max-width:520px;color:#c5ced7;font-size:18px;margin:24px 0 36px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--slate)}
+.stat{padding:34px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}
+.stat b{display:block;font-family:Anton,Impact,sans-serif;font-size:40px;color:var(--y);line-height:1.1}
+.stat small{color:var(--mute);font-size:15px;font-family:"Barlow Condensed",sans-serif;letter-spacing:.5px;text-transform:uppercase;font-weight:600}
+section{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+h2{font-size:clamp(40px,6vw,72px)}h2 em{font-style:normal;color:var(--y)}
+.sec-head p{max-width:440px;color:var(--mute)}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:35% center;border-radius:6px;filter:saturate(1.05)}
+.about p{color:#c5ced7;margin:22px 0}
+.quote{border-left:3px solid var(--y);padding:6px 0 6px 20px;font-family:Anton;font-size:26px;text-transform:uppercase;margin-top:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--ink);padding:40px 32px;transition:background .25s}
+.card:hover{background:var(--slate)}.card:hover .n{letter-spacing:4px}.card .n{transition:letter-spacing .25s}
+.card .n{font-family:Anton;color:var(--y);font-size:15px;letter-spacing:2px}
+.card h3{font-size:22px;margin:18px 0 10px}
+.card p{color:var(--mute);font-size:15px}
+.band{background:var(--y);color:#111;padding:70px 0}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.band h2 em{color:#111;text-decoration:underline}
+.band .btn{background:#111;color:var(--y)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.info{display:grid;gap:4px}
+.row{padding:22px 0;border-bottom:1px solid var(--line)}
+.row small{color:var(--y);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.row div{font-size:18px;margin-top:4px}
+.map{border:1px solid var(--line);border-radius:6px;overflow:hidden;min-height:420px}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fab{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+
+@media (max-width:860px){.links{display:none}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat{border-bottom:1px solid var(--line)}.about,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr}section{padding:80px 0}}
+@media (prefers-reduced-motion:reduce){.{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plan{border:1px solid var(--line);border-radius:8px;padding:36px 30px;display:flex;flex-direction:column;gap:14px;background:var(--ink);transition:transform .25s,border-color .25s}
+.plan:hover{transform:translateY(-4px);border-color:var(--y)}
+.plan.hot{border:2px solid var(--y);position:relative}
+.plan.hot:before{content:"Most popular";position:absolute;top:-13px;left:24px;background:var(--y);color:#111;font:700 12px Inter;padding:4px 10px;border-radius:3px;text-transform:uppercase;letter-spacing:1px}
+.plan h3{font-family:"Barlow Condensed";font-size:24px;text-transform:uppercase;letter-spacing:1px}
+.price{font-family:Anton,Impact;font-size:48px;color:var(--y);line-height:1}.price small{font:500 15px Inter;color:var(--mute)}
+.plan ul{list-style:none;display:grid;gap:8px;color:#c5ced7;font-size:15px;flex:1}
+.plan li:before{content:"";display:inline-block;width:8px;height:8px;background:var(--y);margin-right:10px;transform:rotate(45deg)}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--slate);border:1px solid var(--line);border-radius:8px;padding:36px}
+.panel h3{font-family:Anton,Impact;font-size:32px;text-transform:uppercase;margin-bottom:6px}
+.panel p.sub{color:var(--mute);margin-bottom:22px}
+label{display:block;font-size:13px;font-weight:600;color:#c5ced7;margin:14px 0 6px}
+input,select{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--txt);padding:13px 14px;border-radius:4px;font:16px Inter;min-height:48px}
+input:focus,select:focus{border-color:var(--y);outline:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result{margin-top:20px;padding:18px;border-radius:6px;background:var(--ink);border-left:4px solid var(--y);display:none}
+.result b{font-family:Anton;font-size:36px;color:var(--y)}
+.err{color:#ff8a80;font-size:13px;margin-top:4px;min-height:1em}
+.panel .btn{width:100%;justify-content:center;margin-top:22px;border:0;cursor:pointer;font-family:Inter}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:10px}
+.gallery div{border-radius:6px;background:var(--slate) center/cover;border:1px dashed var(--line);display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:10px}
+.gallery .crop{background-image:url(img/g0.jpg);border:0;transition:background-size .8s cubic-bezier(.2,.7,.2,1);filter:grayscale(.35)}.gallery .crop:hover{filter:none}
+.gallery div:first-child{grid-row:span 2;background-image:url(img/g0.jpg);border:0}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{border:1px solid var(--line);border-radius:8px;padding:30px}
+.review .stars{color:var(--y);letter-spacing:3px}
+.review p{margin:14px 0;color:#c5ced7}.review small{color:var(--mute)}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--y);font-size:24px;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:10px;max-width:760px}
+.mbar{display:none}
+@media (max-width:860px){.plans,.tools,.reviews{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px 140px}.gallery div:first-child{grid-column:span 2;grid-row:auto}
+.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:30}.mbar a{padding:16px;text-align:center;font-weight:700}.mbar a:first-child{background:var(--y);color:#111}.mbar a:last-child{background:#25d366;color:#fff}.fab{display:none}body{padding-bottom:56px}}
+
+/* premium motion layer */
+.js .{opacity:0;transform:translateY(24px)}
+.{transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js ..in{opacity:1;transform:none}
+.>*{transition-delay:inherit}
+.plans. .plan,.grid. .card{transition:opacity .6s,transform .6s,background .25s,border-color .25s}
+.js .plans.:not(.in) .plan,.js .grid.:not(.in) .card{opacity:0;transform:translateY(20px)}
+.plans .plan:nth-child(2),.grid .card:nth-child(2){transition-delay:.08s}.plans .plan:nth-child(3),.grid .card:nth-child(3){transition-delay:.16s}.grid .card:nth-child(4){transition-delay:.24s}.grid .card:nth-child(5){transition-delay:.32s}.grid .card:nth-child(6){transition-delay:.4s}
+header{position:relative;overflow:hidden;background:none}
+.hero-bg{position:absolute;inset:-4%;background:url(img/g0.jpg) center/cover;animation:kb 22s ease-in-out infinite alternate;z-index:-2}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(16,20,24,.96) 0%,rgba(16,20,24,.72) 50%,rgba(16,20,24,.3) 100%),linear-gradient(0deg,var(--ink),transparent 45%)}
+@keyframes kb{to{transform:scale(1.1) translate(-2%,-1%)}}
+.line{display:block}.line>span{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.line:nth-child(2)>span{animation-delay:.12s}.line:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.fade-in{animation:fi .8s .45s both}@keyframes fi{from{opacity:0;transform:translateY(12px)}}
+nav{transition:height .3s,background .3s}nav.scrolled{background:rgba(16,20,24,.96)}nav.scrolled .wrap{height:58px}nav .wrap{transition:height .3s}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--y);z-index:50;width:100%;transform-origin:0 50%;transform:scaleX(0)}
+.marquee{overflow:hidden;background:var(--y);color:#111;padding:14px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 28s linear infinite;font:28px Anton,Impact;text-transform:uppercase;letter-spacing:1px}
+.marquee span{margin:0 28px}.marquee i{font-style:normal;margin:0 6px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--txt);width:48px;height:48px;border-radius:4px;cursor:pointer}
+@media (max-width:860px){.burger{display:grid;place-items:center}.nav-cta{display:none}
+ .links{position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px 24px 20px;display:flex;transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .3s,visibility 0s .3s}
+ .links.open{transform:none;opacity:1;visibility:visible;transition-delay:0s}.links a{padding:14px 0;font-size:18px;color:var(--txt);border-bottom:1px solid var(--line)}
+ header{min-height:92svh}}
+.about img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.about img:hover{transform:scale(1.03)}
+.about{overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .,.js .plans. .plan,.js .grid. .card{opacity:1!important;transform:none!important}}
+
+/* signature layer */
+.ghost-word{position:absolute;right:-2vw;bottom:8vh;font:clamp(140px,26vw,420px)/.8 Anton,Impact;color:transparent;-webkit-text-stroke:2px rgba(245,197,24,.22);z-index:-1;pointer-events:none;letter-spacing:-4px;user-select:none}
+.live{display:inline-flex;align-items:center;gap:10px;background:rgba(16,20,24,.7);border:1px solid var(--line);padding:8px 14px;border-radius:40px;font-size:14px;margin-bottom:22px;backdrop-filter:blur(6px)}
+.live i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.lang{background:none;border:1px solid var(--line);color:var(--txt);height:40px;padding:0 12px;border-radius:4px;font:600 13px Inter;cursor:pointer;margin-right:10px}
+.lang:hover{border-color:var(--y)}
+.navr{display:flex;align-items:center}
+#bar{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none}
+#bar .rod{width:4px;height:180px;background:linear-gradient(var(--line),var(--line));border-radius:2px;position:relative}
+#bar .fill{position:absolute;left:0;top:0;width:100%;background:var(--y);border-radius:2px;height:0}
+#bar .kg{font:16px Anton,Impact;color:var(--y);writing-mode:vertical-rl;letter-spacing:1px}
+#bar .plates{display:flex;gap:2px}#bar .plates b{width:5px;height:22px;background:var(--line);border-radius:1px;transition:background .3s,height .3s}#bar .plates b.on{background:var(--y);height:30px}
+.rules{counter-reset:r;display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.rule{padding:40px 0;border-bottom:1px solid var(--line);display:flex;gap:28px;align-items:baseline}
+.rule:nth-child(odd){padding-right:40px;border-right:1px solid var(--line)}.rule:nth-child(even){padding-left:40px}
+.rule:before{counter-increment:r;content:"0" counter(r);font:18px Anton;color:var(--y)}
+.rule b{font:clamp(26px,3vw,38px)/1.05 Anton,Impact;text-transform:uppercase;display:block}
+.rule small{color:var(--mute);display:block;margin-top:8px}
+.card{position:relative;overflow:hidden}
+.card:after{content:attr(data-n);position:absolute;right:-6px;bottom:-34px;font:150px Anton;color:transparent;-webkit-text-stroke:1px rgba(245,197,24,.15);transition:transform .5s cubic-bezier(.2,.7,.2,1),-webkit-text-stroke-color .3s}
+.card:hover:after{transform:translateY(-16px);-webkit-text-stroke-color:rgba(245,197,24,.5)}
+@media (max-width:860px){#bar{display:none}.rules{grid-template-columns:1fr}.rule:nth-child(n){padding:30px 0;border-right:0}.ghost-word{bottom:auto;top:90px;opacity:.6}.lang{height:48px}}
+
+/* premium motion v3 */
+body:after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}}
+#loader{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:clip-path .9s cubic-bezier(.8,0,.2,1);clip-path:inset(0 0 0 0)}
+#loader.done{clip-path:inset(0 0 100% 0)}
+#loader .bb{display:flex;align-items:center;gap:0}
+#loader .bb i{display:block;background:var(--y);border-radius:2px;animation:plate .5s cubic-bezier(.2,.8,.2,1) both}
+#loader .bb .r{width:220px;height:6px;background:#3a4652;border-radius:3px;animation:none}
+#loader .bb i:nth-child(1){width:12px;height:70px;animation-delay:.25s}#loader .bb i:nth-child(2){width:10px;height:54px;margin-right:2px;animation-delay:.1s}
+#loader .bb i:nth-child(4){width:10px;height:54px;margin-left:2px;animation-delay:.1s}#loader .bb i:nth-child(5){width:12px;height:70px;animation-delay:.25s}
+@keyframes plate{from{transform:scaleY(0)}}
+#loader .lifter{display:block;margin:0 auto;overflow:visible}
+#loader{background:radial-gradient(ellipse 55% 60% at 50% 42%,#1f2830 0%,var(--ink) 70%)}
+#loader .sil{fill:#040506;filter:drop-shadow(0 0 1px #f5c518) drop-shadow(0 0 1px #f5c518) drop-shadow(0 0 14px rgba(245,197,24,.35))}
+#loader .sil .limb,#loader .sil .limb2{fill:none;stroke:#040506;stroke-linecap:round;stroke-width:15}#loader .sil .limb2{stroke-width:12}
+#loader .sil>g:last-child>path:not(.limb):not(.limb2),#loader .sil>g:last-child>ellipse{fill:url(#skinG)}
+#loader .sil>path{fill:url(#legG)}
+#loader .cuts path{fill:none;stroke-linecap:round}
+#loader .cuts .sd{stroke:#000;stroke-width:2.2;opacity:.85}
+#loader .cuts .hl{stroke:#f5c518;stroke-width:1.1;opacity:.45}
+#loader .sil .limb,#loader .sil .limb2{stroke:#1a2026}
+#loader .spot{fill:rgba(245,197,24,.18);filter:blur(4px)}
+#loader .pl{fill:var(--y);opacity:.95}#loader .pl2{fill:none;stroke:#111;stroke-width:3;opacity:.35}#loader .hub{fill:#111}
+#loader .floor{stroke:var(--line);stroke-width:3;stroke-linecap:round}
+#loader .reps{display:block;text-align:center;font:600 12px Inter;letter-spacing:3px;color:var(--mute);margin-top:6px}#loader .reps b{color:var(--y)}
+#loader p{font:22px Anton;letter-spacing:6px;color:var(--txt);margin-top:22px;text-align:center}
+.cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;border-radius:50%;mix-blend-mode:difference}
+.cur.dot{width:8px;height:8px;background:var(--y);margin:-4px 0 0 -4px}
+.cur.ring{width:40px;height:40px;border:1.5px solid var(--y);margin:-20px 0 0 -20px;transition:width .25s,height .25s,margin .25s,background .25s}
+.cur.ring.big{width:72px;height:72px;margin:-36px 0 0 -36px;background:rgba(245,197,24,.15)}
+@media (hover:none),(max-width:860px){.cur{display:none}}
+.btn{position:relative;overflow:hidden;will-change:transform}
+.btn:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover:after{left:130%}
+h2 .ch{display:inline-block;transform:translateY(110%) rotate(6deg);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s}
+h2 .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.04em}
+h2.split-in .ch{transform:none;opacity:1}
+.plan{transform-style:preserve-3d;will-change:transform}
+.plan .glow{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(245,197,24,.14),transparent 60%)}
+.plan:hover .glow{opacity:1}.plan{position:relative}
+.about img{will-change:transform}
+.eyebrow:before{transform-origin:left;animation:draw 1s .3s cubic-bezier(.2,.8,.2,1) both}@keyframes draw{from{transform:scaleX(0)}}
+.stat{position:relative;overflow:hidden}.stat:before{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .5s}.stat:hover:before{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){body:after,#loader{display:none}h2 .ch{transform:none;opacity:1}}
+
+header{isolation:isolate}
+header:before{content:"";position:absolute;inset:-3%;translate:var(--px,0) var(--py,0);transition:translate .4s ease-out;background:url(img/g0.jpg) center/cover;animation:kb 22s ease-in-out infinite alternate;z-index:-2}
+header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(16,20,24,.96) 0%,rgba(16,20,24,.72) 50%,rgba(16,20,24,.3) 100%),linear-gradient(0deg,var(--ink),transparent 45%)}
+header{min-height:100svh}
+.about,.contact{align-items:start}
+.mbar a:last-child{color:#0b2e17}
+.skip{left:16px!important;top:-80px;position:fixed}.skip:focus{top:16px}
+footer .wrap{justify-content:flex-start;gap:8px 32px}
+.plan h3,.panel h3,.card h3{font:22px/1.2 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:0 0 8px}
+
+.logo{display:inline-flex;align-items:center;gap:10px}.logo .mark{flex:none;transition:transform .3s}.logo:hover .mark{transform:translateX(3px)}
+
+/* animation layer restored */
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal .card,.js .reveal .plan,.js .reveal .rule,.js .reveal .panel,.js .reveal .gallery>div{opacity:0;transform:translateY(30px) scale(.98);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),background .25s,border-color .25s}
+.js .reveal.in .card,.js .reveal.in .plan,.js .reveal.in .rule,.js .reveal.in .panel,.js .reveal.in .gallery>div{opacity:1;transform:none}
+.reveal.in>*:nth-child(2){transition-delay:.1s}.reveal.in>*:nth-child(3){transition-delay:.2s}.reveal.in>*:nth-child(4){transition-delay:.3s}.reveal.in>*:nth-child(5){transition-delay:.4s}.reveal.in>*:nth-child(6){transition-delay:.5s}
+.js .about.reveal img{clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}.js .about.reveal.in img{clip-path:inset(0 0 0 0)}
+h2 .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+h2 .ch{display:inline-block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+h2.split-in .ch{transform:none}
+.plan{transform-style:preserve-3d}
+@media (prefers-reduced-motion:reduce){.js .reveal,.js .reveal *{opacity:1!important;transform:none!important;clip-path:none!important}h2 .ch{transform:none}}
+</style>
+<meta property="og:title" content="Force Fitness Gym — Gadhinglaj">
+<meta property="og:description" content="5.0 rated gym on Bhadgaon Road, Gadhinglaj. Open till 12 AM. Book a free trial.">
+<meta property="og:image" content="img/g0.jpg">
+<meta name="theme-color" content="#101418">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"Force Fitness Gym","telephone":"+917720989846","image":"img/g0.jpg","address":{"@type":"PostalAddress","streetAddress":"Kalekar Complex, Bhadgaon Road, Doctor's Colony","addressLocality":"Gadhinglaj","addressRegion":"Maharashtra","postalCode":"416502","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"96"}}</script>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div><svg class="lifter" viewBox="0 10 240 200" width="260" height="217" aria-hidden="true"><ellipse class="spot" cx="120" cy="206" rx="80" ry="6"/><defs><radialGradient id="skinG" cx="50%" cy="35%" r="65%"><stop offset="0" stop-color="#3a434c"/><stop offset=".55" stop-color="#161b20"/><stop offset="1" stop-color="#040506"/></radialGradient>
+<linearGradient id="legG" x1="0" x2="1"><stop offset="0" stop-color="#05070a"/><stop offset=".5" stop-color="#2a323a"/><stop offset="1" stop-color="#05070a"/></linearGradient></defs><g class="sil"><path d="M100 134 Q96 150 101 170 Q98 186 100 199 L95 206 L113 206 L110 198 Q114 184 113 170 Q119 150 120 136 Z"><animate attributeName="d" dur="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.45;.55;1" keySplines=".45 0 .55 1;0 0 1 1;.45 0 .55 1" values="M100 134 Q96 150 101 170 Q98 186 100 199 L95 206 L113 206 L110 198 Q114 184 113 170 Q119 150 120 136 Z;M100 172 Q79 163 77 178 Q85 191 96 199 L91 206 L109 206 L106 198 Q98 187 95 182 Q108 181 120 174 Z;M100 172 Q79 163 77 178 Q85 191 96 199 L91 206 L109 206 L106 198 Q98 187 95 182 Q108 181 120 174 Z;M100 134 Q96 150 101 170 Q98 186 100 199 L95 206 L113 206 L110 198 Q114 184 113 170 Q119 150 120 136 Z"/></path><path d="M140 134 Q144 150 139 170 Q142 186 140 199 L145 206 L127 206 L130 198 Q126 184 127 170 Q121 150 120 136 Z"><animate attributeName="d" dur="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.45;.55;1" keySplines=".45 0 .55 1;0 0 1 1;.45 0 .55 1" values="M140 134 Q144 150 139 170 Q142 186 140 199 L145 206 L127 206 L130 198 Q126 184 127 170 Q121 150 120 136 Z;M140 172 Q161 163 163 178 Q155 191 144 199 L149 206 L131 206 L134 198 Q142 187 145 182 Q132 181 120 174 Z;M140 172 Q161 163 163 178 Q155 191 144 199 L149 206 L131 206 L134 198 Q142 187 145 182 Q132 181 120 174 Z;M140 134 Q144 150 139 170 Q142 186 140 199 L145 206 L127 206 L130 198 Q126 184 127 170 Q121 150 120 136 Z"/></path><g><animateTransform attributeName="transform" type="translate" dur="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.45;.55;1" keySplines=".45 0 .55 1;0 0 1 1;.45 0 .55 1" values="0 0;0 38;0 38;0 0"/>
+<rect x="8" y="58" width="224" height="5" rx="2.5"/>
+<rect x="10" y="28" width="13" height="66" rx="3"/><rect x="24" y="34" width="11" height="54" rx="3"/><rect x="36" y="44" width="6" height="34" rx="2"/>
+<rect x="217" y="28" width="13" height="66" rx="3"/><rect x="205" y="34" width="11" height="54" rx="3"/><rect x="198" y="44" width="6" height="34" rx="2"/>
+<path d="M112 50 L112 57 Q96 59 86 65 Q75 67 73 78 Q72 89 78 96 L84 95 Q88 108 96 118 Q100 127 100 137 L140 137 Q140 127 144 118 Q152 108 156 95 L162 96 Q168 89 167 78 Q165 67 154 65 Q144 59 128 57 L128 50 Z"/>
+<path class="limb" d="M79 84 Q67 92 65 102"/><path class="limb2" d="M65 102 Q60 84 62 61"/>
+<path class="limb" d="M161 84 Q173 92 175 102"/><path class="limb2" d="M175 102 Q180 84 178 61"/>
+<ellipse cx="72" cy="90" rx="8" ry="11" transform="rotate(25 72 90)"/><ellipse cx="168" cy="90" rx="8" ry="11" transform="rotate(-25 168 90)"/>
+<g class="cuts">
+<path class="hl" d="M90 70 Q104 64 118 68 M150 70 Q136 64 122 68"/>
+<path class="sd" d="M96 82 Q108 90 119 85 M144 82 Q132 90 121 85"/>
+<path class="sd" d="M120 70 V128"/>
+<path class="sd" d="M110 96 Q115 94 119 96 M130 96 Q125 94 121 96 M110 106 Q115 104 119 106 M130 106 Q125 104 121 106 M111 116 Q115 114 119 116 M129 116 Q125 114 121 116"/>
+<path class="hl" d="M109 93 Q114 91 118 93 M131 93 Q126 91 122 93 M110 103 Q114 101 118 103 M130 103 Q126 101 122 103"/>
+<path class="sd" d="M80 72 Q86 80 84 92 M160 72 Q154 80 156 92"/>
+<path class="hl" d="M76 76 Q75 84 78 90 M164 76 Q165 84 162 90"/>
+<path class="sd" d="M100 120 Q104 128 104 136 M140 120 Q136 128 136 136"/>
+<path class="hl" d="M68 86 Q66 92 68 98 M172 86 Q174 92 172 98"/>
+<path class="sd" d="M114 52 Q120 56 126 52"/>
+</g><path d="M108 36 Q108 22 120 22 Q132 22 132 36 Q132 46 126 51 L114 51 Q108 46 108 36 Z"/></g></g></svg><span class="reps">SQUATTING <b id="rep">0</b> KG</span><p>FORCE FITNESS</p></div></div>
+<div class="cur ring" aria-hidden="true"></div><div class="cur dot" aria-hidden="true"></div>
+<div id="prog" aria-hidden="true"></div>
+<div id="bar" aria-hidden="true"><span class="kg" id="kg">0 KG</span><div class="rod"><div class="fill" id="fill"></div></div><div class="plates" id="plates"><b></b><b></b><b></b><b></b><b></b></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="logo" href="#main" aria-label="Force Fitness home"><svg class="mark" viewBox="0 0 24 20" width="26" height="22" aria-hidden="true"><rect x="0" y="0" width="22" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="7.5" width="16" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="15" width="10" height="5" rx="2.5" fill="#f5c518"/></svg>FORCE<span>FITNESS</span></a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <div class="links" id="menu"><a href="#about">About</a><a href="#training">Training</a><a href="#plans">Plans</a><a href="#trial">Free Trial</a><a href="#visit">Visit</a></div>
+  <div class="navr"><a class="btn nav-cta" href="tel:+917720989846">Call Now</a></div>
+</div></nav>
+
+<header id="main"><div class="ghost-word" aria-hidden="true">FORCE</div><div class="wrap">
+  <div class="live" id="live"><i></i><span id="liveTxt">Open today · till 12 AM</span></div>
+  <div class="eyebrow">Bhadgaon Road · Gadhinglaj</div>
+  <h1><span class="line"><span>Your body</span></span><span class="line"><span>can do it.</span></span><span class="line"><span><em>Convince your mind.</em></span></span></h1>
+  <p class="fade-in">A fully equipped strength and fitness gym on Bhadgaon Road. Real iron, coaches on the floor, and doors open late — until 12 AM.</p>
+  <div class="cta fade-in">
+    <a class="btn" href="tel:+917720989846"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 077209 89846</a>
+    <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Force+Fitness+Gym,+Kalekar+Complex,+Bhadgaon+Road,+Gadhinglaj" target="_blank" rel="noopener">Get Directions →</a>
+  </div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div><span>Strength</span><i>✦</i><span>Muscle</span><i>✦</i><span>Fat loss</span><i>✦</i><span>Coached</span><i>✦</i><span>Open till 12 AM</span><i>✦</i><span>Gadhinglaj</span><i>✦</i><span>Strength</span><i>✦</i><span>Muscle</span><i>✦</i><span>Fat loss</span><i>✦</i><span>Coached</span><i>✦</i><span>Open till 12 AM</span><i>✦</i><span>Gadhinglaj</span><i>✦</i></div></div>
+<div class="stats">
+  <div class="stat"><b><span data-count="5.0" data-dec="1">5.0</span><span aria-hidden="true"> ★</span></b><small>Google rating · <span data-count="96">96</span> reviews</small></div>
+  <div class="stat"><b>12 AM</b><small>Open late every night</small></div>
+  <div class="stat"><b>Full</b><small>Machines + free weights</small></div>
+  <div class="stat"><b>Coached</b><small>Trainers on the floor</small></div>
+</div>
+
+<section id="about"><div class="wrap about reveal">
+  <img  src="img/g0.jpg" alt="Training floor at Force Fitness Gym with plate-loaded machines and cable stations">
+  <div >
+    <div class="eyebrow">About the gym</div>
+    <h2>Built for <em>serious</em> training</h2>
+    <p>Force Fitness sits in Kalekar Complex, Doctor's Colony — a spacious training floor lined with mirrors, plate-loaded machines, cable stations and Olympic plates.</p>
+    <p>Whether you are stepping into a gym for the first time or chasing a new personal record, there is room, equipment and guidance for every level.</p>
+    <div class="quote">"Never give up. Great things take time."</div>
+  </div>
+</div></section>
+
+<section id="training" style="background:var(--slate)"><div class="wrap">
+  <div class="sec-head reveal">
+    <h2>What you can <em>train</em></h2>
+    <p>Everything you need under one roof. Ask at the front desk about memberships and personal training.</p>
+  </div>
+  <div class="grid reveal">
+    <div class="card" data-n="01"><div class="n">01</div><h3>Strength Training</h3><p>Benches, racks, barbells and Olympic plates for compound lifts and progressive overload.</p></div>
+    <div class="card" data-n="02"><div class="n">02</div><h3>Machine Workouts</h3><p>Selectorized and plate-loaded machines for every muscle group — safe for beginners.</p></div>
+    <div class="card" data-n="03"><div class="n">03</div><h3>Weight Loss</h3><p>Structured routines and guidance to burn fat and build lasting habits.</p></div>
+    <div class="card" data-n="04"><div class="n">04</div><h3>Muscle Building</h3><p>Hypertrophy-focused training with cable stations and isolation equipment.</p></div>
+    <div class="card" data-n="05"><div class="n">05</div><h3>Personal Coaching</h3><p>Coaches on the floor to correct form and plan your progress.</p></div>
+    <div class="card" data-n="06"><div class="n">06</div><h3>Late-Night Sessions</h3><p>Busy day? Train after work — the gym stays open until midnight.</p></div>
+  </div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+  <div class="sec-head reveal"><h2>Rules of the <em>floor</em></h2><p>Straight off our walls. This is how Force trains.</p></div>
+  <div class="rules reveal">
+    <div class="rule"><div><b>Your body can do it</b><small>It's time to convince your mind.</small></div></div>
+    <div class="rule"><div><b>Never give up</b><small>Great things take time.</small></div></div>
+    <div class="rule"><div><b>Form before weight</b><small>Coaches on the floor keep every rep clean.</small></div></div>
+    <div class="rule"><div><b>Rack your plates</b><small>Respect the iron and the people around you.</small></div></div>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <div class="sec-head reveal"><h2>Membership <em>plans</em></h2><p>Flexible plans for every goal. Call or visit the desk for current pricing.</p></div>
+  <div class="plans reveal">
+    <div class="plan"><span class="glow"></span><h3>Monthly</h3><div class="price" style="font-size:32px">Call for price</div><ul><li>Full gym floor access</li><li>Open till 12 AM</li><li>Locker &amp; changing area</li></ul><a class="btn ghost" href="#trial">Book free trial</a></div>
+    <div class="plan hot"><span class="glow"></span><h3>Quarterly</h3><div class="price" style="font-size:32px">Call for price</div><ul><li>Everything in Monthly</li><li>Starter workout plan</li><li>Diet guidance session</li></ul><a class="btn" href="#trial">Book free trial</a></div>
+    <div class="plan"><span class="glow"></span><h3>Yearly</h3><div class="price" style="font-size:32px">Call for price</div><ul><li>Everything in Quarterly</li><li>Best value per month</li><li>Monthly progress check</li></ul><a class="btn ghost" href="#trial">Book free trial</a></div>
+  </div>
+</div></section>
+
+<section id="trial" style="background:var(--slate)"><div class="wrap">
+  <div class="sec-head reveal"><h2>Know your <em>numbers</em></h2><p>Check your BMI, then book a free trial session — it goes straight to our WhatsApp.</p></div>
+  <div class="tools reveal">
+    <form class="panel" id="bmi" novalidate>
+      <h3>BMI Calculator</h3><p class="sub">A quick starting point for your goals.</p>
+      <div class="two"><div><label for="h">Height (cm)</label><input id="h" type="number" inputmode="decimal" min="100" max="230" placeholder="170"></div>
+      <div><label for="w">Weight (kg)</label><input id="w" type="number" inputmode="decimal" min="25" max="250" placeholder="70"></div></div>
+      <div class="err" id="bmiErr" role="alert"></div>
+      <button class="btn" type="submit">Calculate</button>
+      <div class="result" id="bmiOut" aria-live="polite"><b id="bmiVal"></b> <span id="bmiTxt"></span></div>
+    </form>
+    <form class="panel" id="book" novalidate>
+      <h3>Book a free trial</h3><p class="sub">We'll confirm your slot on WhatsApp.</p>
+      <label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Rahul Patil">
+      <div class="two"><div><label for="ph">Phone</label><input id="ph" type="tel" inputmode="numeric" autocomplete="tel" placeholder="98XXXXXXXX"></div>
+      <div><label for="gl">Goal</label><select id="gl"><option>Weight loss</option><option>Muscle gain</option><option>General fitness</option><option>Strength</option></select></div></div>
+      <label for="tm">Preferred time</label><select id="tm"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Late night</option></select>
+      <div class="err" id="bookErr" role="alert"></div>
+      <button class="btn" type="submit">Send on WhatsApp →</button>
+    </form>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="sec-head reveal"><h2>Inside <em>Force</em></h2><p>Mirrors, machines and plenty of floor space.</p></div>
+  <div class="gallery reveal"><div role="img" aria-label="Main training floor"></div><div class="crop" style="background-position:22% 70%;background-size:320%" role="img" aria-label="Plate-loaded bench close-up"></div><div class="crop" style="background-position:95% 55%;background-size:300%" role="img" aria-label="Coach on the floor"></div><div class="crop" style="background-position:18% 20%;background-size:330%" role="img" aria-label="Motivation poster on the wall"></div><div class="crop" style="background-position:60% 40%;background-size:280%" role="img" aria-label="Cable and machine stations"></div></div>
+</div></section>
+
+<section id="reviews" style="background:var(--slate)"><div class="wrap">
+  <div class="sec-head reveal"><h2>5.0 from <em>96</em> reviews</h2><p>What members say on Google.</p></div>
+  <div  style="text-align:center"><div style="font:64px Anton;color:var(--y)">★★★★★</div><p style="color:#c5ced7;margin:10px 0 26px">Rated 5.0 by 96 members on Google.</p><a class="btn" href="https://www.google.com/maps/search/Force+Fitness+Gym+Gadhinglaj" target="_blank" rel="noopener">Read reviews on Google →</a></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head reveal"><h2>Common <em>questions</em></h2></div>
+  <div >
+    <details><summary>Is the first session free?</summary><p>Yes — book a free trial above and we'll confirm a time on WhatsApp.</p></details>
+    <details><summary>What are the gym timings?</summary><p>We're open daily until 12 AM. Call 077209 89846 to confirm morning timings.</p></details>
+    <details><summary>I'm a complete beginner. Is that okay?</summary><p>Absolutely. Coaches on the floor will show you the machines and correct your form.</p></details>
+    <details><summary>Where exactly is the gym?</summary><p>Kalekar Complex, Bhadgaon Road, Doctor's Colony, Gadhinglaj. See the map below.</p></details>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <h2>Start <em>today</em>.</h2>
+  <a class="btn" href="#trial">Book your free trial →</a>
+</div></div>
+
+<section id="visit"><div class="wrap contact reveal">
+  <div >
+    <div class="eyebrow">Visit us</div>
+    <h2>Find <em>Force</em></h2>
+    <div class="info">
+      <div class="row"><small>Address</small><div>Kalekar Complex, Bhadgaon Road, Doctor's Colony, Gadhinglaj, Maharashtra 416502</div></div>
+      <div class="row"><small>Phone</small><div><a href="tel:+917720989846">077209 89846</a></div></div>
+      <div class="row"><small>Hours</small><div>Open daily · Closes 12 AM</div></div>
+      <div class="row"><small>Plus code</small><div>69C2+V3 Gadhinglaj</div></div>
+      <a class="btn" style="margin-top:28px;width:max-content" href="https://www.google.com/maps/dir/?api=1&destination=Force+Fitness+Gym,+Kalekar+Complex,+Bhadgaon+Road,+Gadhinglaj" target="_blank" rel="noopener">Get directions →</a>
+    </div>
+  </div>
+  <div class="map"><iframe loading="lazy" title="Map to Force Fitness Gym" src="https://www.google.com/maps?q=Force+Fitness+Gym,+Bhadgaon+Road,+Gadhinglaj&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap"><span style="display:inline-flex;align-items:center;gap:10px"><svg class="mark" viewBox="0 0 24 20" width="26" height="22" aria-hidden="true"><rect x="0" y="0" width="22" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="7.5" width="16" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="15" width="10" height="5" rx="2.5" fill="#f5c518"/></svg>© 2026 Force Fitness Gym, Gadhinglaj</span><span>Kalekar Complex · Bhadgaon Road</span></div></footer>
+
+<a class="fab" href="https://wa.me/917720989846" target="_blank" rel="noopener" aria-label="Chat with Force Fitness on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.5.4.1.1.1.6-.1 1.2z"/></svg></a>
+
+<div class="mbar"><a href="tel:+917720989846">Call</a><a href="https://wa.me/917720989846" target="_blank" rel="noopener">WhatsApp</a></div>
+<script>
+const $=id=>document.getElementById(id);
+$('bmi').onsubmit=e=>{e.preventDefault();const h=+$('h').value,w=+$('w').value;
+ if(!(h>=100&&h<=230&&w>=25&&w<=250)){$('bmiErr').textContent='Enter height 100–230 cm and weight 25–250 kg.';return}
+ $('bmiErr').textContent='';const b=w/((h/100)**2);let t=b<18.5?'Underweight — focus on strength & muscle gain.':b<25?'Healthy — keep building strength.':b<30?'Overweight — fat-loss plan recommended.':'Obese range — start with guided training.';
+ $('bmiVal').textContent=b.toFixed(1);$('bmiTxt').textContent=t;$('bmiOut').style.display='block'};
+$('book').onsubmit=e=>{e.preventDefault();const n=$('nm').value.trim(),p=$('ph').value.replace(/\D/g,'');
+ if(!n||p.length<10){$('bookErr').textContent=!n?'Please enter your name.':'Enter a 10-digit phone number.';return}
+ $('bookErr').textContent='';const m=`Hi Force Fitness! I'd like a free trial.\nName: ${n}\nPhone: ${p}\nGoal: ${$('gl').value}\nTime: ${$('tm').value}`;
+ window.open('https://wa.me/917720989846?text='+encodeURIComponent(m),'_blank')};
+const io=new IntersectionObserver(e=>e.forEach(x=>{x.target.classList.toggle('in',x.isIntersecting)}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+const nav=document.querySelector('nav'),prog=document.getElementById('prog'),bur=document.querySelector('.burger'),menu=document.getElementById('menu');
+addEventListener('scroll',()=>{const h=document.documentElement;nav.classList.toggle('scrolled',scrollY>40);prog.style.transform=`scaleX(${scrollY/(h.scrollHeight-innerHeight)||0})`},{passive:true});
+bur.onclick=()=>{const o=menu.classList.toggle('open');bur.setAttribute('aria-expanded',o);bur.setAttribute('aria-label',o?'Close menu':'Open menu')};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');bur.setAttribute('aria-expanded',false)});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,d=+(el.dataset.dec||0);
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const t0=performance.now();(function f(t){const k=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-k,3));el.textContent=v.toFixed(d);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+// live closing countdown (closes 12 AM)
+(function(){const t=document.getElementById('liveTxt');function u(){const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const d=m-n,h=Math.floor(d/36e5),mi=Math.floor(d%36e5/6e4);
+ t.textContent=`Open today · closes in ${h}h ${mi}m`}u();setInterval(u,3e4);window._live=u})();
+// barbell scroll meter
+const fill=document.getElementById('fill'),kg=document.getElementById('kg'),pl=[...document.querySelectorAll('#plates b')];
+addEventListener('scroll',()=>{const h=document.documentElement,k=Math.min(scrollY/(h.scrollHeight-innerHeight)||0,1);fill.style.height=k*100+'%';kg.textContent=Math.round(k*200)+' KG';pl.forEach((b,i)=>b.classList.toggle('on',k>=(i+1)/5-.001))},{passive:true});
+
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (min-width:861px)').matches;
+// loader
+const ld=document.getElementById('loader');function hideL(){ld.classList.add('done');setTimeout(()=>ld.remove(),1000)}
+if(RM)ld.remove();else{addEventListener('load',()=>setTimeout(hideL,1800));setTimeout(hideL,3800);{const r=document.getElementById('rep'),t0=performance.now();(function f(t){if(!ld.isConnected)return;r.textContent=Math.min(180,Math.round((t-t0)/1800*180));requestAnimationFrame(f)})(t0)}}
+if(fine&&!RM){
+ // cursor
+ const dot=document.querySelector('.cur.dot'),ring=document.querySelector('.cur.ring');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+ addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px)`});
+ (function loop(){rx+=(mx-rx)*.18;ry+=(my-ry)*.18;ring.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)})();
+ document.querySelectorAll('a,button,summary,input,select,.card,.plan').forEach(el=>{el.addEventListener('mouseenter',()=>ring.classList.add('big'));el.addEventListener('mouseleave',()=>ring.classList.remove('big'))});
+ // magnetic buttons
+ document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
+
+}
+
+// split h2 into letters
+if(!RM){document.querySelectorAll('h2').forEach(h=>{h.setAttribute('aria-label',h.textContent);const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const wd=document.createElement('span');wd.className='wd';wd.setAttribute('aria-hidden','true');[...w].forEach(ch=>{const x=document.createElement('span');x.className='ch';x.textContent=ch;wd.append(x)});f.append(wd)});c.replaceWith(f)}else walk(c)});walk(h);h.querySelectorAll('.ch').forEach((c,i)=>c.style.transitionDelay=i*25+'ms')});
+ const ho=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('split-in',e.isIntersecting)}),{threshold:.3});document.querySelectorAll('h2').forEach(h=>ho.observe(h))}
+if(fine&&!RM){
+ document.querySelectorAll('.plan').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(900px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+ const hd=document.querySelector('header'),gw=document.querySelector('.ghost-word');hd.addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hd.style.setProperty('--px',x*-24+'px');hd.style.setProperty('--py',y*-16+'px');gw.style.translate=`${x*50}px ${y*30}px`});
+}
+if(!RM){const ai=document.querySelector('.about img');addEventListener('scroll',()=>{const r=ai.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;ai.style.translate=`0 ${(r.top+r.height/2-innerHeight/2)*-.08}px`},{passive:true})}
+</script>
+</body>
+</html>
