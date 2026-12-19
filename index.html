@@ -64,7 +64,7 @@ h2{font-size:clamp(40px,6vw,72px)}h2 em{font-style:normal;color:var(--y)}
 .row small{color:var(--y);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
 .row div{font-size:18px;margin-top:4px}
 .map{border:1px solid var(--line);border-radius:6px;overflow:hidden;min-height:420px}
-.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .fab{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
@@ -230,6 +230,8 @@ h2 .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom
 h2 .ch{display:inline-block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 h2.split-in .ch{transform:none}
 .plan{transform-style:preserve-3d}
+.telx{display:inline-block;padding:12px 0;margin:-12px 0}
+.live.shut i{background:#e5484d!important;box-shadow:none!important;animation:none!important}
 </style>
 <meta property="og:title" content="Force Fitness Gym — Gadhinglaj">
 <meta property="og:description" content="5.0 rated gym on Bhadgaon Road, Gadhinglaj. Open till 12 AM. Book a free trial.">
@@ -371,7 +373,7 @@ h2.split-in .ch{transform:none}
   <div class="sec-head reveal"><h2>Common <em>questions</em></h2></div>
   <div >
     <details><summary>Is the first session free?</summary><p>Yes — book a free trial above and we'll confirm a time on WhatsApp.</p></details>
-    <details><summary>What are the gym timings?</summary><p>We're open daily until 12 AM. Call 077209 89846 to confirm morning timings.</p></details>
+    <details><summary>What are the gym timings?</summary><p>Monday to Saturday, until 12 AM. Closed on Sunday. Call 077209 89846 to confirm morning timings.</p></details>
     <details><summary>I'm a complete beginner. Is that okay?</summary><p>Absolutely. Coaches on the floor will show you the machines and correct your form.</p></details>
     <details><summary>Where exactly is the gym?</summary><p>Kalekar Complex, Bhadgaon Road, Doctor's Colony, Gadhinglaj. See the map below.</p></details>
   </div>
@@ -388,13 +390,13 @@ h2.split-in .ch{transform:none}
     <h2>Find <em>Force</em></h2>
     <div class="info">
       <div class="row"><small>Address</small><div>Kalekar Complex, Bhadgaon Road, Doctor's Colony, Gadhinglaj, Maharashtra 416502</div></div>
-      <div class="row"><small>Phone</small><div><a href="tel:+917720989846">077209 89846</a></div></div>
-      <div class="row"><small>Hours</small><div>Open daily · Closes 12 AM</div></div>
+      <div class="row"><small>Phone</small><div><a class="telx" href="tel:+917720989846">077209 89846</a></div></div>
+      <div class="row"><small>Hours</small><div>Mon–Sat · Closes 12 AM · Sunday closed</div></div>
       <div class="row"><small>Plus code</small><div>69C2+V3 Gadhinglaj</div></div>
       <a class="btn" style="margin-top:28px;width:max-content" href="https://www.google.com/maps/dir/?api=1&destination=Force+Fitness+Gym,+Kalekar+Complex,+Bhadgaon+Road,+Gadhinglaj" target="_blank" rel="noopener">Get directions →</a>
     </div>
   </div>
-  <div class="map"><iframe loading="lazy" title="Map to Force Fitness Gym" src="https://www.google.com/maps?q=Force+Fitness+Gym,+Bhadgaon+Road,+Gadhinglaj&output=embed"></iframe></div>
+  <div class="map"><iframe loading="lazy" title="Map to Force Fitness Gym" src="https://www.google.com/maps?q=Force+Fitness+Gym,+Bhadgaon+Road,+Gadhinglaj&t=k&z=18&output=embed"></iframe></div>
 </div></section>
 
 <footer><div class="wrap"><span style="display:inline-flex;align-items:center;gap:10px"><svg class="mark" viewBox="0 0 24 20" width="26" height="22" aria-hidden="true"><rect x="0" y="0" width="22" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="7.5" width="16" height="5" rx="2.5" fill="#f5c518"/><rect x="0" y="15" width="10" height="5" rx="2.5" fill="#f5c518"/></svg>© 2026 Force Fitness Gym, Gadhinglaj</span><span>Kalekar Complex · Bhadgaon Road</span></div></footer>
@@ -411,7 +413,7 @@ $('book').onsubmit=e=>{e.preventDefault();const n=$('nm').value.trim(),p=$('ph')
  if(!n||p.length<10){$('bookErr').textContent=!n?'Please enter your name.':'Enter a 10-digit phone number.';return}
  $('bookErr').textContent='';const m=`Hi Force Fitness! I'd like a free trial.\nName: ${n}\nPhone: ${p}\nGoal: ${$('gl').value}\nTime: ${$('tm').value}`;
  window.open('https://wa.me/917720989846?text='+encodeURIComponent(m),'_blank')};
-const io=new IntersectionObserver(e=>e.forEach(x=>{x.target.classList.toggle('in',x.isIntersecting)}),{threshold:.15});
+const io=new IntersectionObserver(e=>e.forEach(x=>{x.target.classList.toggle('in',x.isIntersecting)}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 <script>
@@ -425,7 +427,7 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 // live closing countdown (closes 12 AM)
 (function(){const t=document.getElementById('liveTxt');function u(){const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const d=m-n,h=Math.floor(d/36e5),mi=Math.floor(d%36e5/6e4);
- t.textContent=n.getHours()<5?'Closed now · opens in the morning':`Open today · closes in ${h}h ${mi}m`}u();setInterval(u,3e4);window._live=u})();
+ const sh=n.getDay()===0||n.getHours()<5;document.getElementById('live').classList.toggle('shut',sh);t.textContent=n.getDay()===0?'Closed today · opens Monday':n.getHours()<5?'Closed now · opens in the morning':`Open today · closes in ${h}h ${mi}m`}u();setInterval(u,3e4);window._live=u})();
 // barbell scroll meter
 const fill=document.getElementById('fill'),kg=document.getElementById('kg'),pl=[...document.querySelectorAll('#plates b')];
 addEventListener('scroll',()=>{const h=document.documentElement,k=Math.min(scrollY/(h.scrollHeight-innerHeight)||0,1);fill.style.height=k*100+'%';kg.textContent=Math.round(k*200)+' KG';pl.forEach((b,i)=>b.classList.toggle('on',k>=(i+1)/5-.001))},{passive:true});
@@ -447,7 +449,7 @@ if(fine&&!RM){
 
 // split h2 into letters
 if(!RM){document.querySelectorAll('h2').forEach(h=>{h.setAttribute('aria-label',h.textContent);const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const wd=document.createElement('span');wd.className='wd';wd.setAttribute('aria-hidden','true');[...w].forEach(ch=>{const x=document.createElement('span');x.className='ch';x.textContent=ch;wd.append(x)});f.append(wd)});c.replaceWith(f)}else walk(c)});walk(h);h.querySelectorAll('.ch').forEach((c,i)=>c.style.transitionDelay=i*25+'ms')});
- const ho=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('split-in',e.isIntersecting)}),{threshold:.3});document.querySelectorAll('h2').forEach(h=>ho.observe(h))}
+ const ho=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('split-in',e.isIntersecting)}),{threshold:0,rootMargin:'0px 0px -5% 0px'});document.querySelectorAll('h2').forEach(h=>ho.observe(h))}
 if(fine&&!RM){
  document.querySelectorAll('.plan').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(900px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
  const hd=document.querySelector('header'),gw=document.querySelector('.ghost-word');hd.addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;hd.style.setProperty('--px',x*-24+'px');hd.style.setProperty('--py',y*-16+'px');gw.style.translate=`${x*50}px ${y*30}px`});
