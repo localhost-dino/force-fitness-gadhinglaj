@@ -70,7 +70,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .fab{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 
 @media (max-width:860px){.links{display:none}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat{border-bottom:1px solid var(--line)}.about,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr}section{padding:80px 0}}
-@media (prefers-reduced-motion:reduce){.{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .plan{border:1px solid var(--line);border-radius:8px;padding:36px 30px;display:flex;flex-direction:column;gap:14px;background:var(--ink);transition:transform .25s,border-color .25s}
@@ -139,7 +138,6 @@ nav{transition:height .3s,background .3s}nav.scrolled{background:rgba(16,20,24,.
  header{min-height:92svh}}
 .about img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.about img:hover{transform:scale(1.03)}
 .about{overflow:hidden}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .,.js .plans. .plan,.js .grid. .card{opacity:1!important;transform:none!important}}
 
 /* signature layer */
 .ghost-word{position:absolute;right:-2vw;bottom:8vh;font:clamp(140px,26vw,420px)/.8 Anton,Impact;color:transparent;-webkit-text-stroke:2px rgba(245,197,24,.22);z-index:-1;pointer-events:none;letter-spacing:-4px;user-select:none}
@@ -208,7 +206,6 @@ h2.split-in .ch{transform:none;opacity:1}
 .about img{will-change:transform}
 .eyebrow:before{transform-origin:left;animation:draw 1s .3s cubic-bezier(.2,.8,.2,1) both}@keyframes draw{from{transform:scaleX(0)}}
 .stat{position:relative;overflow:hidden}.stat:before{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .5s}.stat:hover:before{transform:scaleX(1)}
-@media (prefers-reduced-motion:reduce){body:after,#loader{display:none}h2 .ch{transform:none;opacity:1}}
 
 header{isolation:isolate}
 header:before{content:"";position:absolute;inset:-3%;translate:var(--px,0) var(--py,0);transition:translate .4s ease-out;background:url(img/g0.jpg) center/cover;animation:kb 22s ease-in-out infinite alternate;z-index:-2}
@@ -233,7 +230,6 @@ h2 .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom
 h2 .ch{display:inline-block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 h2.split-in .ch{transform:none}
 .plan{transform-style:preserve-3d}
-@media (prefers-reduced-motion:reduce){.js .reveal,.js .reveal *{opacity:1!important;transform:none!important;clip-path:none!important}h2 .ch{transform:none}}
 </style>
 <meta property="og:title" content="Force Fitness Gym — Gadhinglaj">
 <meta property="og:description" content="5.0 rated gym on Bhadgaon Road, Gadhinglaj. Open till 12 AM. Book a free trial.">
@@ -425,7 +421,7 @@ addEventListener('scroll',()=>{const h=document.documentElement;nav.classList.to
 bur.onclick=()=>{const o=menu.classList.toggle('open');bur.setAttribute('aria-expanded',o);bur.setAttribute('aria-label',o?'Close menu':'Open menu')};
 menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');bur.setAttribute('aria-expanded',false)});
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,d=+(el.dataset.dec||0);
- if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const t0=performance.now();(function f(t){const k=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-k,3));el.textContent=v.toFixed(d);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+ if(false)return;const t0=performance.now();(function f(t){const k=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-k,3));el.textContent=v.toFixed(d);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 // live closing countdown (closes 12 AM)
@@ -435,7 +431,7 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 const fill=document.getElementById('fill'),kg=document.getElementById('kg'),pl=[...document.querySelectorAll('#plates b')];
 addEventListener('scroll',()=>{const h=document.documentElement,k=Math.min(scrollY/(h.scrollHeight-innerHeight)||0,1);fill.style.height=k*100+'%';kg.textContent=Math.round(k*200)+' KG';pl.forEach((b,i)=>b.classList.toggle('on',k>=(i+1)/5-.001))},{passive:true});
 
-const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (min-width:861px)').matches;
+const RM=false,fine=matchMedia('(hover:hover) and (min-width:861px)').matches;
 // loader
 const ld=document.getElementById('loader');function hideL(){ld.classList.add('done');setTimeout(()=>ld.remove(),1000)}
 if(RM)ld.remove();else{addEventListener('load',()=>setTimeout(hideL,1800));setTimeout(hideL,3800);{const r=document.getElementById('rep'),t0=performance.now();(function f(t){if(!ld.isConnected)return;r.textContent=Math.min(180,Math.round((t-t0)/1800*180));requestAnimationFrame(f)})(t0)}}
