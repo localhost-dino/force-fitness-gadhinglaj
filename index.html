@@ -85,8 +85,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .panel h3{font-family:Anton,Impact;font-size:32px;text-transform:uppercase;margin-bottom:6px}
 .panel p.sub{color:var(--mute);margin-bottom:22px}
 label{display:block;font-size:13px;font-weight:600;color:#c5ced7;margin:14px 0 6px}
-input,select{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--txt);padding:13px 14px;border-radius:4px;font:16px Inter;min-height:48px}
-input:focus,select:focus{border-color:var(--y);outline:none}
+input,select,textarea{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--txt);padding:13px 14px;border-radius:4px;font:16px Inter;min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--y);outline:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .result{margin-top:20px;padding:18px;border-radius:6px;background:var(--ink);border-left:4px solid var(--y);display:none}
 .result b{font-family:Anton;font-size:36px;color:var(--y)}
@@ -239,6 +239,8 @@ h2.split-in .ch{transform:none}
 .rc .st{color:var(--y);letter-spacing:2px}.rc p{color:#d6dde4;font-size:15px;line-height:1.55;margin:0;flex:1}
 .rc .who{display:flex;align-items:center;gap:10px}.rc .av{width:38px;height:38px;border-radius:50%;background:var(--y);color:#111;display:grid;place-items:center;font:20px Anton}.rc b{display:block;color:#fff;font-size:14px;text-transform:capitalize}.rc small{color:#8a96a3;font-size:12px}
 @media(max-width:600px){.rc{width:280px;padding:18px}}
+.rvf{max-width:620px;margin:40px auto 0;text-align:left}.rvf textarea{width:100%;resize:vertical;font:inherit}
+.stars{display:flex;gap:4px;margin:6px 0 14px}.stars button{background:none;border:0;font-size:38px;line-height:1;color:#3a4652;cursor:pointer;padding:4px;min-width:44px;min-height:44px;transition:color .2s,transform .2s}.stars button.on{color:var(--y)}.stars button:hover{transform:scale(1.15)}
 </style>
 <meta property="og:title" content="Force Fitness Gym — Gadhinglaj">
 <meta property="og:description" content="5.0 rated gym on Bhadgaon Road, Gadhinglaj. Open till 12 AM. Book a free trial.">
@@ -376,6 +378,16 @@ h2.split-in .ch{transform:none}
   <div  style="text-align:center"><div style="font:64px Anton;color:var(--y)">★★★★★</div><p style="color:#c5ced7;margin:10px 0 26px">Rated 5.0 by 96 members on Google.</p></div>
   <div class="rv" aria-label="Member reviews from Google"><div class="rvt" id="rv1"></div><div class="rvt rev2" id="rv2"></div></div>
   <div style="text-align:center;margin-top:34px"><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="https://www.google.com/search?q=Force+Fitness+Gym+Gadhinglaj#lrd=0x3bc08f00ad71cacf:0x1b0d6596bfa5097d,3,,," target="_blank" rel="noopener">★ Write a review</a><a class="btn ghost" href="https://www.google.com/search?q=Force+Fitness+Gym+Gadhinglaj#lrd=0x3bc08f00ad71cacf:0x1b0d6596bfa5097d,1,,," target="_blank" rel="noopener">Read all 96 reviews →</a></div></div>
+
+  <form class="panel rvf reveal" id="rvForm" novalidate>
+    <h3>Write your review</h3><p class="sub">Trained at Force? Tell others how it went.</p>
+    <div class="stars" role="radiogroup" aria-label="Your rating"><button type="button" role="radio" aria-checked="false" aria-label="1 star" data-v="1">★</button><button type="button" role="radio" aria-checked="false" aria-label="2 stars" data-v="2">★</button><button type="button" role="radio" aria-checked="false" aria-label="3 stars" data-v="3">★</button><button type="button" role="radio" aria-checked="false" aria-label="4 stars" data-v="4">★</button><button type="button" role="radio" aria-checked="true" aria-label="5 stars" data-v="5">★</button></div>
+    <label for="rn">Your name</label><input id="rn" autocomplete="name" maxlength="60" placeholder="Rahul Patil">
+    <label for="rt">Your review</label><textarea id="rt" rows="4" maxlength="800" placeholder="What do you like about Force Fitness?"></textarea>
+    <div class="err" id="rvErr" role="alert"></div>
+    <button class="btn" type="submit">Post review on Google →</button>
+    <p class="sub" id="rvOk" aria-live="polite" style="margin:14px 0 0"></p>
+  </form>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -470,5 +482,13 @@ function card(r){const c=document.createElement('article');c.className='rc';cons
 const p=document.createElement('p');p.textContent=r[2];const w=document.createElement('div');w.className='who';const av=document.createElement('span');av.className='av';av.textContent=r[0][0].toUpperCase();
 const d=document.createElement('div');const b=document.createElement('b');b.textContent=r[0].toLowerCase();const sm=document.createElement('small');sm.textContent='Google review · '+r[1];d.append(b,sm);w.append(av,d);c.append(st,p,w);return c}
 [[0,15,'rv1'],[15,30,'rv2']].forEach(([a,z,id])=>{const t=document.getElementById(id),L=R.slice(a,z);[...L,...L].forEach((r,i)=>{const c=card(r);if(i>=L.length)c.setAttribute('aria-hidden','true');t.append(c)})})})();</script>
+<script>(function(){const f=document.getElementById('rvForm'),bs=[...f.querySelectorAll('.stars button')];let v=5;
+const paint=n=>bs.forEach(b=>{b.classList.toggle('on',+b.dataset.v<=n);b.setAttribute('aria-checked',+b.dataset.v===v)});paint(v);
+bs.forEach(b=>{b.onclick=()=>{v=+b.dataset.v;paint(v)};b.onmouseenter=()=>paint(+b.dataset.v);b.onmouseleave=()=>paint(v)});
+f.onsubmit=async e=>{e.preventDefault();const n=document.getElementById('rn').value.trim(),t=document.getElementById('rt').value.trim(),er=document.getElementById('rvErr'),ok=document.getElementById('rvOk');
+ er.textContent=!n?'Please enter your name.':t.length<5?'Please write a few words.':'';if(er.textContent)return;
+ const cp=navigator.clipboard?navigator.clipboard.writeText(t).then(()=>1,()=>0):Promise.resolve(0);
+ open('https://www.google.com/search?q=Force+Fitness+Gym+Gadhinglaj#lrd=0x3bc08f00ad71cacf:0x1b0d6596bfa5097d,3,,,','_blank','noopener');const c=await cp;
+ ok.textContent=c?'Your review is copied. On Google, choose '+v+' star'+(v>1?'s':'')+', paste it and tap Post. Thank you!':'Google is open: choose '+v+' star'+(v>1?'s':'')+', type your review and tap Post. Thank you!'}})();</script>
 </body>
 </html>
